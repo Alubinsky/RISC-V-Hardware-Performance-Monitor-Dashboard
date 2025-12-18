@@ -1,0 +1,32 @@
+# Build artifacts
+*.o
+*.elf
+*.bin
+*.hex
+*.map
+*.d
+build/
+*.pyc
+__pycache__/
+*.egg-info/
+dist/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Python
+venv/
+.env
+.venv
+env/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
